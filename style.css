@@ -11,6 +11,14 @@ body{
     border: 1px solid black;
     width: 80%;
     height: 600px;
+    display: flex;
+    /*
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    */
+    flex-wrap: wrap;
+    gap: 1em;
 }
 
 .item{
@@ -18,4 +26,18 @@ body{
     height: 100px;
     background-color: brown;
     border: 1px solid black;
+    border-radius: 10px;
+    text-align: center;
+    padding: 1em;
+    color: yellow;
+    font-weight: 700;
+}
+
+.item1{
+    
+}
+
+.item3{
+    flex-grow: 3;
+    flex-shrink: 1;
 }
